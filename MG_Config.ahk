@@ -1,10 +1,10 @@
-﻿MG_IniFileVersion=1.41
+MG_IniFileVersion=1.41
 MG_8Dir=0
 MG_ActiveAsTarget=0
 MG_Interval=20
 MG_AlwaysHook=0
 MG_PrvntCtxtMenu=1
-MG_Threshold=15
+MG_Threshold=30
 MG_LongThresholdX=800
 MG_LongThresholdY=600
 MG_LongThreshold=700
@@ -394,8 +394,8 @@ return
 
 MG_Gesture_RB_UL_:
 	if (!MG_IsExDefault()) {
-		;Close
-		Send, ^w
+		;New tab
+		Send, ^t
 		
 		
 	}
@@ -403,7 +403,7 @@ return
 
 MG_GetAction_RB_UL_:
 	if (!MG_IsExDefault()) {
-		MG_ActionStr := "Close"
+		MG_ActionStr := "New tab"
 	}
 return
 
@@ -480,15 +480,15 @@ return
 
 MG_Gesture_RB_UD_:
 	if (!MG_IsExDefault()) {
-		;New tab
-		Send, ^t
+		;Close
+		Send, ^w
 		
 	}
 return
 
 MG_GetAction_RB_UD_:
 	if (!MG_IsExDefault()) {
-		MG_ActionStr := "New tab"
+		MG_ActionStr := "Close"
 	}
 return
 
